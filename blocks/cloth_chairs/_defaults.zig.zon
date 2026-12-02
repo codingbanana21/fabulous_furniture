@@ -1,0 +1,13 @@
+.{
+	.tags = .{.cloth},
+	.blockHealth = 2,
+	.drops = .{
+		.{.items = .{.auto}},
+	},
+	.model = .{
+		.base = "fabulous_furniture:cloth_chair"
+		.side = "fabulous_furniture:cloth_chair"
+	},
+	.solid = true,
+	.rotation = "cubyz:torch",
+}
