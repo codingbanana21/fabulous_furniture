@@ -1,4 +1,4 @@
-![Fabulous Furniture](fabulous_furniture.jpg)
+![Fabulous Furniture](fabulous_furniture.png)
 # Fabulous Furniture
 
 
