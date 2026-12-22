@@ -1,6 +1,6 @@
 .{
 	.tags = .{.choppable, .wood},
-	.blockHealth = 6,
+	.blockHealth = 4,
 	.drops = .{
 		.{.items = .{.auto}},
 	},

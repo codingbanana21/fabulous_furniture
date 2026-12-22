@@ -1,6 +1,6 @@
 .{
 	.tags = .{.cloth},
-	.blockHealth = 2,
+	.blockHealth = 1,
 	.drops = .{
 		.{.items = .{.auto}},
 	},
