@@ -1,0 +1,9 @@
+.{
+	.tags = .{.cloth},
+	.blockHealth = 2,
+	.drops = .{
+		.{.items = .{.auto}},
+	},
+	.model = ."fabulous_furniture:cushion",
+	.solid = true,
+}
